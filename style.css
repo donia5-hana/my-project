@@ -1,0 +1,68 @@
+body{background-color: beige;
+     text-align: center;
+    }
+h2 {
+    color: #38bdf8;
+}
+button{
+    background-color: #38bdf8;
+    color:white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+ul{
+    padding: 0;
+    list-style: none;
+}
+courses-list {
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 20px;
+}
+courses-card {background-color: #fff;
+border: 1px solid #38bdf8;
+border-radius: 12px;
+padding: 20px;
+width: 200px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1 );
+text-align: center;
+}
+form-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1 );
+}
+input-group{
+    margin-bottom: 15px;
+    text-align: left;
+}
+input-group label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input-group input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #38bdf8;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+btn-submit:hover{
+background-color: #0ea5e9;
+}
+from-container h2{
+ text-align: center; 
+ margin-top: 30px;
+ margin-bottom: 20px;
+ color: #38bdf8;
+}
